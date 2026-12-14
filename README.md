@@ -1,4 +1,4 @@
-#  Bitespeed Identity Reconciliation API
+#  Identity Reconciliation API
 
 This project implements the Bitespeed Backend Task for Identity Reconciliation.
 
